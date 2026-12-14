@@ -1,0 +1,34 @@
+:root {
+  --paper: #fff8ec;
+  --surface: #fffdf8;
+  --green: #20533c;
+  --green-deep: #123b2b;
+  --green-soft: #e3efe3;
+  --cranberry: #ad3944;
+  --gold: #d9aa4c;
+  --ink: #233d30;
+  --muted: #627369;
+  --line: #e3ddce;
+  --focus: #245f8a;
+  --serif: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --sans: system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: radial-gradient(ellipse at 50% 0%, #fffefa 0%, var(--paper) 54%, #f5eddf 100%); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.55; }
+button, input, textarea, select { font: inherit; }
+button, select { cursor: pointer; }
+button:disabled { cursor: wait; }
+a { color: inherit; }
+::selection { background: #dcebe0; color: var(--green-deep); }
+
+textarea, select { border: 1px solid #bac9bd; border-radius: 10px; background: #fff; color: var(--ink); transition: border-color 140ms ease, box-shadow 140ms ease; }
+textarea { display: block; width: 100%; min-height: 93px; padding: 12px 14px; resize: vertical; font-size: 14px; line-height: 1.5; }
+textarea::placeholder, input::placeholder { color: #84948a; opacity: 1; }
+textarea:focus, input:focus, select:focus { outline: 0; border-color: var(--focus); box-shadow: 0 0 0 3px rgba(30, 108, 166, .18); }
+[aria-invalid="true"] { border-color: var(--cranberry); }
+select { min-height: 48px; padding: 0 11px; font-size: 13px; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
